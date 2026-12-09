@@ -413,3 +413,10 @@ Areas of interest:
 - Physical Device Functional Testing: Conducted
 - Long-Duration Stress Testing: Not Tested
 
+
+## QA Documentation and Testing Evidence
+
+- [Software QA Test Report](docs/QA_Test_Report.md)
+- [Physical Device Performance Samples](evidence/performance_samples.csv)
+- [Android APK Releases](../../releases)
+
