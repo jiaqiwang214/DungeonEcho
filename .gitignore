@@ -1,0 +1,48 @@
+# Unity generated files
+**/Library/
+**/Temp/
+**/Obj/
+**/obj/
+**/Build/
+**/Builds/
+**/Logs/
+**/UserSettings/
+**/MemoryCaptures/
+**/Recordings/
+
+# Android and Gradle
+**/.gradle/
+**/.idea/
+**/.kotlin/
+**/build/
+**/local.properties
+*.iml
+
+# IDE files
+.vscode/
+*.csproj
+*.sln
+*.user
+*.pidb
+
+# Android application packages
+*.apk
+*.aab
+
+# Signing and sensitive files
+*.jks
+*.keystore
+*.p12
+.env
+.env.*
+*credentials.json
+*secrets.properties
+*keystore.properties
+
+# Raw logs
+*.log
+*.log.*
+
+# Operating system files
+.DS_Store
+Thumbs.db
